@@ -1,5 +1,6 @@
-Welcome to the iforgit wiki!
+Welcome to the iForGit wiki!
 
-Documentation can be located here:
+Knowledgebase and other educational content on iForGit will be posted here.\
 
+Product documentation can be located here:\
 http://www.mobigogo.net/files/docs/iforgit
